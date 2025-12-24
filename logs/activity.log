@@ -1,0 +1,15 @@
+2024-12-06 15:03:16 - User logged in successfully: Student ID = 100900000
+2024-12-06 15:03:27 - User logged out.
+2024-12-06 15:05:26 - New user registered successfully.
+2024-12-06 15:19:32 - New user registered successfully.
+2024-12-06 16:09:52 - New user registered successfully.
+2024-12-06 16:38:56 - New user registered successfully.
+2024-12-13 19:29:48 - Failed login attempt: Student ID = 1111111
+2024-12-13 19:53:14 - User logged in successfully: Student ID = 100900000
+2024-12-13 19:53:23 - User logged out.
+2024-12-13 19:53:34 - User logged in successfully: Student ID = 100900000
+2024-12-13 19:53:59 - User logged out.
+2024-12-13 22:52:01 - User logged in successfully: Student ID = 100900000
+2024-12-13 22:52:05 - User logged out.
+2024-12-13 22:52:28 - User logged in successfully: Student ID = 100900000
+2024-12-13 22:52:35 - User logged out.
